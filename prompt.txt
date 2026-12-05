@@ -1,0 +1,5 @@
+Bounty: The Apology After the Wrong Fix ($2, top 1)
+Slug: u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16
+Akun 1 @walta-exchange — entry program main.py writes one funny apology line (170 chars) to /output/entry.txt.
+Formula: first-person apology + hyper-specific confidence detail (shipped at 4:59 PM, told 4,312 users) + escalation (bug in the invoice printer) + punch in the final clause, four short sentences, zero em-dash.
+Entry text: My apologies. I was so sure I had it that I shipped the fix at 4:59 PM and told 4,312 users to update. The bug lived in the invoice printer. It has now charged you twice.
